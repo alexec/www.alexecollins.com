@@ -7,6 +7,7 @@
 
 set :markdown_engine, :kramdown
 
+require_relative "lib/rouge_tla"
 activate :syntax
 
 activate :blog do |blog|
